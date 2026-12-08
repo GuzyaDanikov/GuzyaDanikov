@@ -1,16 +1,23 @@
-## Hi there 👋
+### Привет! Я студент 3 курса РТУ МИРЭА («Прикладная математика и информатика») 👋
 
-<!--
-**GuzyaDanikov/GuzyaDanikov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Развиваюсь в направлении **Системного анализа (System Analysis)** и проектирования IT-систем. Умею переводить бизнес-требования в понятную для разработки архитектуру, проектировать модели данных и логику интеграций.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Навыки и стек
+* **Системный анализ и проектирование:** UML (Use Case, Class, Component, Sequence Diagrams), Draw.io, проектирование User Flow и состояний системы.
+* **Базы данных и интеграции:** SQL (PostgreSQL, MySQL — сложные выборки, `JOIN`, агрегация), архитектура REST API, JSON / XML.
+* **Разработка и инструменты:** Python, C, C++, GDScript (Godot Engine), Git.
+* **Языки:** Английский — свободный (C1/C2), Немецкий — B1.
+
+---
+
+### Ключевые проекты в портфолио
+
+1. **[ChessPlatformUML](https://github.com/GuzyaDanikov/ChessPlatformUML)** — полное архитектурное проектирование высоконагруженной платформы для онлайн-шахмат (аналог Chess.com). Включает функциональные требования, сценарии пользователей и 5 UML-диаграмм трёхзвенной архитектуры.
+2. **[StockMarketSim](https://github.com/GuzyaDanikov/StockMarketSim)** — мобильный симулятор биржевой торговли для Android на Godot 4.7.2. Проектирование User Flow, логики брокерского счёта, расчёта доходности портфеля и генерации рыночных событий (с готовой сборкой `.apk` в Releases).
+
+---
+
+### Опыт
+* **Стажёр-разработчик, ООО «Вега»** *(Лето 2024)* — разработка алгоритмов обработки данных на C++ и Python-скриптов для систематизации радиоснимков под ML-модели.
